@@ -12,7 +12,7 @@ Click the green layers icon at the bottom of any lesson group in the main screen
 
 In the page that opens, type a subject of "Practice", click **Switch to Manual Entry** if available at the bottom More menu (otherwise you are already in manual entry), then enter a large number in **Level**, such as 1000, so the lesson can be easily found at the very bottom of the main screen  - and just click **Save & Generate**, leaving all the text areas empty, and ignoring what value there is in the Exercise Type field.
 
-After the "Practice" lesson is created - whether by yourself or others - you can choose in its bottom **More** menu the option **Readd my mistakes here**
+After the "Practice" lesson is created - whether by yourself or others - you can choose in its bottom **More** menu the option **Readd my mistakes here**. You'll be asked to confirm this selection.
 
 Every time you make a mistake - a copy of that exercise will be added to this designated lesson.
 
