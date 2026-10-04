@@ -11,7 +11,9 @@ Switching to manual entry means using manually side by side a free AI online ser
 
 Before we start to go through generating lessons - please check your **Profile settings** (accessible from the top right menu) - making sure you are in the right language that you want to learn, but also what is the language that you learn it from, how many exercises to generate on each generation and more.
 
-Personally, I find **[Google AI Studio](https://aistudio.google.com/prompts/new_chat)** to be the best free online AI service. It's important to select a free model on the right top side - otherwise, you'll get a message that says "Link an API key to unlock" (which means, money please!). I use at the time of writing this **Gemini 3.8 Flash**.
+Personally, I find **[Google AI Studio](https://aistudio.google.com/prompts/new_chat)** to be the best free online AI service. It's important to select a free model on the right top side - otherwise, you'll get a message that says "Link an API key to unlock" (which means, money please!). I use at the time of writing the model **Gemini 3.8 Flash**.
+
+
 
 
 
