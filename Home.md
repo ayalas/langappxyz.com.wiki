@@ -4,7 +4,7 @@ Check out how to [create learning content manually](https://github.com/ayalas/la
 
 **Setting up a Practice my mistakes lesson**
 
-As you have more and more lessons, going through them in their entirety becomes time consuming and ineffective.
+As you have more and more lessons, going through them in their entirety becomes time consuming and less effective.
 Many times you want to be able to focus on the exercises you got wrong.
 For this, if you don't see a lesson by the name of "Practice" or "Practice by mistakes" - create your own.
 Creating an empty lesson is possible in the manual entry mode of the **Generate Lesson** page.
