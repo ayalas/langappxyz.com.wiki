@@ -1,4 +1,4 @@
-The whole idea in **langappxyz.com** is to have as many lessons and exercises as much as we wish to learn and share our learning with fellow others.
+The whole idea in **langappxyz.com** is to have as many lessons and exercises as we wish to learn and share our learning with fellow others.
 So while the actual learning is done when clicking on any lesson title in the main page, it is that small green layers link at the end of each group of lessons that allows us to add more learning content.
 
 When you click on one of the green layers links in the main screen after login, it takes you to the Generate Lesson page.
