@@ -3,6 +3,7 @@ Welcome to the langappxyz.com wiki!
 Check out how to [create learning content manually](https://github.com/ayalas/langappxyz.com/wiki/Creating-manual-learning-content-in-langappxyz.com) to be able to use langappxyz.com effectively.
 
 **Setting up a Practice my mistakes lesson**
+
 As you have more and more lessons, going through them in their entirety is too time consuming.
 Many times you want to be able to focus on the exercises you got wrong.
 For this, if you don't see a lesson by the name of "Practice" or "Practice by mistakes" - create your own.
