@@ -16,4 +16,4 @@ After the "Practice" lesson is created - whether by yourself or others - you can
 
 Every time you make a mistake - a copy of that exercise will be added to this designated lesson.
 
-Tip: Notice the **score** at the top right on the app and set up a daily goal for yourself - how many exercises (points) you wish to complete every day.
+**Tip**: Notice the **score** at the top right on the app and set up a daily goal for yourself - how many exercises (points) you wish to complete every day.
