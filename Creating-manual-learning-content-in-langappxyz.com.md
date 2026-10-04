@@ -15,7 +15,7 @@ Personally, I find **[Google AI Studio](https://aistudio.google.com/prompts/new_
 
 As in the automatic AI generation, the first step is to define what lesson do we want to generate:
 
-**Subject ** - enter a topic - it could be an aspect of the language, such as "complex sentences" or a subject matter, such as "Marxist theory".
+**Subject** - enter a topic - it could be an aspect of the language, such as "complex sentences" or a subject matter, such as "Marxist theory".
 
 **Exercise type** - what king of exercise to generate. I find **Match words** (a crosswords pazzel) and **Translate with bucket list** to be best for me, but you are welcome to explore other options. For instance, when I was learning Danish, I noticed I get the prepositions (on, in, at, etc.) wrong a lot - so using the Fill in words is designed specifically to improve your prepositions placing, but it is a bit advanced, because you have to type in, without options to choose from.
 
