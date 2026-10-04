@@ -1,11 +1,17 @@
 The whole idea in langappxyz.com is to have as many lessons and exercises as much as we wish to learn and share our learning with fellow others.
 So while the actual learning is done when clicking on any lesson title in the main page, it is that small green layers link at the end of each group of lessons that allows us to add more learning content.
+
 When you click on one of the green layers links in the main screen after login, it takes you to the Generate Lesson page.
 By default, this page loads in its AI Generation mode - that means it allows you only to choose a subject, a type of exercise and sometimes a difficulty level by choosing number of matches or wrong extra options.
+
 While this may work - this mechanism is unreliable as it relies an experimental free AI service mounted by [uncloseai](https://uncloseai.com/). Sometimes the uncloseai team takes its service offline, or slows it down too much for us to use it effectively.
+
 The alternative is to Switch to Manual Entry - which is the name of the button that appears inside the bottom More menu of the Generate Lesson page.
 Switching to manual entry means using manually side by side a free AI online service of your choosing to generate lessons.
-Before we start to go through that - please check your profile settings - of course, making sure you are in the right language that you want to learn, but also what is the language that you learn it from, how many exercises to generate on each generation and more.
+
+Before we start to go through generating lessons - please check your Profile settings (accessible from the top right menu) - making sure you are in the right language that you want to learn, but also what is the language that you learn it from, how many exercises to generate on each generation and more.
+
+
 
 
 
