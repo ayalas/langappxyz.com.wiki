@@ -13,11 +13,7 @@ Before we start to go through generating lessons - please check your **Profile s
 
 Personally, I find **[Google AI Studio](https://aistudio.google.com/prompts/new_chat)** to be the best free online AI service. It's important to select a free model on the right top side - otherwise, you'll get a message that says "Link an API key to unlock" (which means, money please!). I use at the time of writing the model **Gemini 3.8 Flash**.
 
-
-
-
-
-
-
-
+As in the automatic AI generation, the first step is to define what lesson do we want to generate:
+**Subject **- enter a topic - it could be an aspect of the language, such as "complex sentences" or a subject matter, such as "Marxist theory".
+**Exercise type** - what king of exercise to generate. I find **Match words** (a crosswords pazzel) and **Translate with bucket list** to be best for me, but you are welcome to explore other options. For instance, when I was learning Danish, I noticed I get the prepositions (on, in, at, etc.) wrong a lot - so using the Fill in words is designed specifically to improve your prepositions placing, but it is a bit advanced, because you have to type in, without options to choose from.
 
